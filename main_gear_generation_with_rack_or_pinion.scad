@@ -1,4 +1,3 @@
-//use <rack_profile.scad> // Used only for parameter definitions, not geometry generation
 $t=1;
 SHOW_VISUALIZATIONS = false;
 // --- Animation Setup ---
